@@ -1,4 +1,4 @@
-This program lets you acquire and display real time data on stocks. This is currently limited to real time daily closing price, trading volume as well as simple moving average over a 50 day time period.
+Vantage Point lets you acquire and display real time data on stocks. This is currently limited to real time daily closing price, trading volume as well as simple moving average over a 50 day time period.
 
 Real time stock data is acquired through the AlphaVantage API. 
 
